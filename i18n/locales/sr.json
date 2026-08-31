@@ -92,5 +92,7 @@
   "footer": {
     "developedBy": "Napravljeno od strane",
     "guide": "Како функционише"
-  }
+  },
+  "clients": { "pick": "Клијенти", "save": "Сачувај клијента" },
+  "senders": { "pick": "Пошиљаоци", "save": "Сачувај пошиљаоца" }
 }

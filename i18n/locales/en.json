@@ -218,7 +218,22 @@
     "customColor": "Custom colour",
     "reset": "Reset",
     "appearanceControls": "Appearance",
-    "changeAppearance": "Change the invoice's appearance"
+    "changeAppearance": "Change the invoice's appearance",
+    "templates": {
+      "classic": { "name": "Classic", "description": "Logo left, large invoice title right" },
+      "modern": { "name": "Modern", "description": "Stacked header over a full-width accent rule" },
+      "sidebar": { "name": "Sidebar", "description": "Full-height accent rail carries the details" },
+      "boldHeader": { "name": "Bold Header", "description": "Full-bleed colour band across the top" },
+      "minimal": { "name": "Minimal", "description": "No rules, fills or logo — whitespace does the work" },
+      "letterhead": { "name": "Letterhead", "description": "Centred masthead, formal and symmetrical" },
+      "compact": { "name": "Compact", "description": "Tight receipt-style sheet for short invoices" },
+      "twoTone": { "name": "Two-Tone", "description": "Soft tinted bands behind header and totals" },
+      "bordered": { "name": "Bordered", "description": "Ruled frame throughout, official-form feel" },
+      "leftRail": { "name": "Left Rail", "description": "Thin accent stripe, editorial spacing" },
+      "statement": { "name": "Statement", "description": "Summary strip of key figures up front" },
+      "corner": { "name": "Corner", "description": "Amount due stamped in the top corner" },
+      "column": { "name": "Column", "description": "Metadata column beside the items, spec-sheet style" }
+    }
   },
   "meta": {
     "title": "Free Invoice Generator | Invoify",

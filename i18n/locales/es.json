@@ -138,5 +138,8 @@
     "description": "Crea una factura profesional en minutos. Trece plantillas, tus colores y tu logotipo, y un PDF para descargar o enviar por correo. Gratis y sin registro.",
     "ogTitle": "Generador de facturas gratuito",
     "ogDescription": "Trece plantillas. Rellena y descarga el PDF. Sin cuenta."
-  }
+  },
+  "clients": { "heading": "Clientes guardados", "pick": "Clientes", "save": "Guardar cliente" },
+  "senders": { "heading": "Remitentes guardados", "pick": "Remitentes", "save": "Guardar remitente" },
+  "gallery": { "title": "Elige una plantilla", "description": "Elige un diseño y ajusta el color de acento, la tipografía y la densidad. Los cambios se muestran al instante.", "accent": "Acento", "font": "Tipografía", "density": "Densidad", "comfortable": "Cómodo", "compact": "Compacto", "spacious": "Espacioso", "reset": "Restablecer" }
 }

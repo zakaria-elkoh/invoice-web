@@ -14,88 +14,74 @@ import type { TemplateProps } from "./TemplateFrame";
  */
 export type TemplateEntry = {
     id: number;
-    name: string;
-    description: string;
+    translationKey: string;
     load: () => Promise<{ default: ComponentType<TemplateProps> }>;
 };
 
 export const TEMPLATES: TemplateEntry[] = [
     {
         id: 1,
-        name: "Classic",
-        description: "Logo left, large invoice title right",
+        translationKey: "classic",
         load: () => import("./layouts/Classic"),
     },
     {
         id: 2,
-        name: "Modern",
-        description: "Stacked header over a full-width accent rule",
+        translationKey: "modern",
         load: () => import("./layouts/Modern"),
     },
     {
         id: 3,
-        name: "Sidebar",
-        description: "Full-height accent rail carries the details",
+        translationKey: "sidebar",
         load: () => import("./layouts/Sidebar"),
     },
     {
         id: 4,
-        name: "Bold Header",
-        description: "Full-bleed colour band across the top",
+        translationKey: "boldHeader",
         load: () => import("./layouts/BoldHeader"),
     },
     {
         id: 5,
-        name: "Minimal",
-        description: "No rules, fills or logo — whitespace does the work",
+        translationKey: "minimal",
         load: () => import("./layouts/Minimal"),
     },
     {
         id: 6,
-        name: "Letterhead",
-        description: "Centred masthead, formal and symmetrical",
+        translationKey: "letterhead",
         load: () => import("./layouts/Letterhead"),
     },
     {
         id: 7,
-        name: "Compact",
-        description: "Tight receipt-style sheet for short invoices",
+        translationKey: "compact",
         load: () => import("./layouts/Compact"),
     },
     {
         id: 8,
-        name: "Two-Tone",
-        description: "Soft tinted bands behind header and totals",
+        translationKey: "twoTone",
         load: () => import("./layouts/TwoTone"),
     },
     {
         id: 9,
-        name: "Bordered",
-        description: "Ruled frame throughout, official-form feel",
+        translationKey: "bordered",
         load: () => import("./layouts/Bordered"),
     },
     {
         id: 10,
-        name: "Left Rail",
-        description: "Thin accent stripe, editorial spacing",
+        translationKey: "leftRail",
         load: () => import("./layouts/LeftRail"),
     },
     {
         id: 11,
-        name: "Statement",
-        description: "Summary strip of key figures up front",
+        translationKey: "statement",
         load: () => import("./layouts/Statement"),
     },
     {
         id: 12,
-        name: "Corner",
-        description: "Amount due stamped in the top corner",
+        translationKey: "corner",
         load: () => import("./layouts/Corner"),
     },
     {
         id: 13,
-        name: "Column",
-        description: "Metadata column beside the items, spec-sheet style",
+        translationKey: "column",
         load: () => import("./layouts/Column"),
     },
 ];

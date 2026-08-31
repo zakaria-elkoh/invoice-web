@@ -92,5 +92,7 @@
   "footer": {
     "developedBy": "開発者",
     "guide": "使い方"
-  }
+  },
+  "clients": { "pick": "顧客", "save": "顧客を保存" },
+  "senders": { "pick": "送信者", "save": "送信者を保存" }
 }

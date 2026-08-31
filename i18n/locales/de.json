@@ -138,5 +138,8 @@
     "description": "Erstellen Sie in wenigen Minuten eine professionelle Rechnung. Dreizehn Vorlagen, eigene Farben und Logo, als PDF zum Herunterladen oder Versenden. Kostenlos, ohne Konto.",
     "ogTitle": "Kostenloser Rechnungsgenerator",
     "ogDescription": "Dreizehn Vorlagen. Ausfüllen, PDF herunterladen. Ohne Konto."
-  }
+  },
+  "clients": { "heading": "Gespeicherte Kunden", "pick": "Kunden", "save": "Kunden speichern" },
+  "senders": { "heading": "Gespeicherte Absender", "pick": "Absender", "save": "Absender speichern" },
+  "gallery": { "title": "Vorlage auswählen", "description": "Wählen Sie ein Layout und legen Sie Akzentfarbe, Schriftart und Dichte fest. Änderungen werden sofort angezeigt.", "accent": "Akzent", "font": "Schriftart", "density": "Dichte", "comfortable": "Komfortabel", "compact": "Kompakt", "spacious": "Großzügig", "reset": "Zurücksetzen" }
 }

@@ -192,7 +192,7 @@ const getInvoiceTemplate = async (templateId: number) => {
         const templateModule = await entry.load();
         return templateModule.default;
     } catch (err) {
-        console.error(`Error importing template ${entry.name}: ${err}`);
+        console.error(`Error importing template ${entry.translationKey}: ${err}`);
         return null;
     }
 };

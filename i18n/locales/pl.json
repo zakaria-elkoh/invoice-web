@@ -138,5 +138,7 @@
     "description": "Stwórz profesjonalną fakturę w kilka minut. Trzynaście szablonów, własne kolory i logo oraz PDF do pobrania lub wysłania e-mailem. Za darmo, bez zakładania konta.",
     "ogTitle": "Darmowy generator faktur",
     "ogDescription": "Trzynaście szablonów. Wypełnij i pobierz PDF. Bez konta."
-  }
+  },
+  "clients": { "pick": "Klienci", "save": "Zapisz klienta" },
+  "senders": { "pick": "Nadawcy", "save": "Zapisz nadawcę" }
 }

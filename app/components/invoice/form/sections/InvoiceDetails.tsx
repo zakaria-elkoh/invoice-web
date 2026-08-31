@@ -49,7 +49,7 @@ const InvoiceDetails = () => {
                     <FormInput
                         name="details.invoiceNumber"
                         label={_t("form.steps.invoiceDetails.invoiceNumber")}
-                        placeholder="Invoice number"
+                        placeholder={_t("form.steps.invoiceDetails.invoiceNumber")}
                     />
 
                     <DatePickerFormField
@@ -65,7 +65,7 @@ const InvoiceDetails = () => {
                     <CurrencySelector
                         name="details.currency"
                         label={_t("form.steps.invoiceDetails.currency")}
-                        placeholder="Select Currency"
+                        placeholder={_t("form.steps.invoiceDetails.currency")}
                     />
                 </div>
 

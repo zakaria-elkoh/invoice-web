@@ -30,13 +30,13 @@ const InvoiceSummary = () => {
                     <FormTextarea
                         name="details.additionalNotes"
                         label={_t("form.steps.summary.additionalNotes")}
-                        placeholder="Your additional notes"
+                        placeholder={_t("form.steps.summary.additionalNotes")}
                     />
                     <div className="flex flex-col gap-2">
                         <FormTextarea
                             name="details.paymentTerms"
                             label={_t("form.steps.summary.paymentTerms")}
-                            placeholder="Ex: Net 30"
+                            placeholder={_t("form.steps.summary.paymentTerms")}
                         />
                         {/*
                          * Presets fill the field above rather than replacing

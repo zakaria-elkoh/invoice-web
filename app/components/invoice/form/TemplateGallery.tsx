@@ -461,9 +461,11 @@ const TemplateGallery = ({ variant = "field" }: TemplateGalleryProps) => {
         setTriggerValues(getValues());
     }, [activeId, theme.accentColor, theme.fontId, theme.density, getValues]);
 
-    const activeName =
-        getTemplateEntry(activeId)?.name ??
-        getTemplateEntry(DEFAULT_TEMPLATE_ID)!.name;
+    const activeTemplate =
+        getTemplateEntry(activeId) ?? getTemplateEntry(DEFAULT_TEMPLATE_ID)!;
+    const activeName = _t(
+        `gallery.templates.${activeTemplate.translationKey}.name`
+    );
 
     const previewBase = useMemo<InvoiceType | null>(() => {
         if (!snapshot) return null;
@@ -744,10 +746,14 @@ const TemplateGallery = ({ variant = "field" }: TemplateGalleryProps) => {
 
                                         <div className="border-t border-border bg-card px-3 py-2">
                                             <p className="text-sm font-medium">
-                                                {template.name}
+                                                {_t(
+                                                    `gallery.templates.${template.translationKey}.name`
+                                                )}
                                             </p>
                                             <p className="truncate text-xs text-muted-foreground">
-                                                {template.description}
+                                                {_t(
+                                                    `gallery.templates.${template.translationKey}.description`
+                                                )}
                                             </p>
                                         </div>
                                     </button>

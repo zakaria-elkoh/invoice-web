@@ -120,5 +120,7 @@
     "item": "商品",
     "cancel": "取消",
     "confirm": "确认添加"
-  }
+  },
+  "clients": { "pick": "客户", "save": "保存客户" },
+  "senders": { "pick": "发件人", "save": "保存发件人" }
 }

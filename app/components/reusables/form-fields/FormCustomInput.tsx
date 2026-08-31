@@ -1,5 +1,10 @@
+"use client";
+
 // Components
 import { BaseButton, FormInput } from "@/app/components";
+
+// Contexts
+import { useTranslationContext } from "@/contexts/TranslationContext";
 
 // Icons
 import { Trash2 } from "lucide-react";
@@ -15,6 +20,7 @@ const FormCustomInput = ({
     location,
     removeField,
 }: FormCustomInputProps) => {
+    const { _t } = useTranslationContext();
     const nameKey = `${location}[${index}].key`;
     const nameValue = `${location}[${index}].value`;
     return (
@@ -23,14 +29,18 @@ const FormCustomInput = ({
                 <div className="w-[38%] min-w-0 @xl:w-[8rem]">
                     <FormInput
                         name={nameKey}
-                        placeholder="Name"
+                        placeholder={_t("form.steps.fromAndTo.name")}
                         vertical
                         className="h-9 border-none p-0 font-medium"
                     />
                 </div>
 
                 <div className="min-w-0 flex-1">
-                    <FormInput name={nameValue} placeholder="Value" vertical />
+                    <FormInput
+                        name={nameValue}
+                        placeholder={_t("form.steps.lineItems.description")}
+                        vertical
+                    />
                 </div>
 
                 <BaseButton

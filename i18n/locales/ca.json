@@ -138,5 +138,8 @@
     "description": "Crea una factura professional en minuts. Tretze plantilles, els teus colors i el teu logotip, i un PDF per descarregar o enviar per correu. Gratuït i sense registre.",
     "ogTitle": "Generador de factures gratuït",
     "ogDescription": "Tretze plantilles. Omple i descarrega el PDF. Sense compte."
-  }
+  },
+  "clients": { "heading": "Clients desats", "pick": "Clients", "save": "Desa el client" },
+  "senders": { "heading": "Remitents desats", "pick": "Remitents", "save": "Desa el remitent" },
+  "gallery": { "title": "Tria una plantilla", "description": "Tria un disseny i configura el color d'accent, la tipografia i la densitat. Els canvis es previsualitzen en directe.", "accent": "Accent", "font": "Tipografia", "density": "Densitat", "comfortable": "Còmode", "compact": "Compacte", "spacious": "Espaiós", "reset": "Restableix" }
 }

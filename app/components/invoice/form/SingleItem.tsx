@@ -171,7 +171,7 @@ const SingleItem = ({
                     <FormInput
                         name={`${name}[${index}].name`}
                         label={_t("form.steps.lineItems.name")}
-                        placeholder="Item name"
+                        placeholder={_t("form.steps.lineItems.name")}
                         vertical
                     />
                 </div>
@@ -202,7 +202,7 @@ const SingleItem = ({
                     <Input
                         value={`${total} ${currency}`}
                         readOnly
-                        placeholder="Item total"
+                        placeholder={_t("form.steps.lineItems.total")}
                         className="w-full border-none bg-transparent px-0 text-lg font-medium"
                     />
                 </div>
@@ -210,7 +210,7 @@ const SingleItem = ({
             <FormTextarea
                 name={`${name}[${index}].description`}
                 label={_t("form.steps.lineItems.description")}
-                placeholder="Item description"
+                placeholder={_t("form.steps.lineItems.description")}
             />
             <div>
                 {/* Not allowing deletion for first item when there is only 1 item */}

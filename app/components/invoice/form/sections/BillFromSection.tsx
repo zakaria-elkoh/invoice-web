@@ -56,42 +56,42 @@ const BillFromSection = () => {
             <FormInput
                 name="sender.name"
                 label={_t("form.steps.fromAndTo.name")}
-                placeholder="Your name"
+                placeholder={_t("form.steps.fromAndTo.name")}
             />
             <FormInput
                 name="sender.address"
                 label={_t("form.steps.fromAndTo.address")}
-                placeholder="Your address"
+                placeholder={_t("form.steps.fromAndTo.address")}
             />
             <FormInput
                 name="sender.zipCode"
                 label={_t("form.steps.fromAndTo.zipCode")}
-                placeholder="Your zip code"
+                placeholder={_t("form.steps.fromAndTo.zipCode")}
             />
             <FormInput
                 name="sender.city"
                 label={_t("form.steps.fromAndTo.city")}
-                placeholder="Your city"
+                placeholder={_t("form.steps.fromAndTo.city")}
             />
             <FormInput
                 name="sender.country"
                 label={_t("form.steps.fromAndTo.country")}
-                placeholder="Your country"
+                placeholder={_t("form.steps.fromAndTo.country")}
             />
             <FormInput
                 name="sender.email"
                 label={_t("form.steps.fromAndTo.email")}
-                placeholder="Your email"
+                placeholder={_t("form.steps.fromAndTo.email")}
             />
             <FormInput
                 name="sender.phone"
                 label={_t("form.steps.fromAndTo.phone")}
-                placeholder="Your phone number"
+                placeholder={_t("form.steps.fromAndTo.phone")}
                 type="text"
                 inputMode="tel"
                 pattern="[0-9+\-\(\)\s]*"
                 aria-describedby="phone-format"
-                onInput={(e) => {
+                onInput={(e: React.FormEvent<HTMLInputElement>) => {
                     const target = e.target as HTMLInputElement;
                     target.value = target.value.replace(/[^\d\+\-\(\)\s]/g, "");
                 }}
